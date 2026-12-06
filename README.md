@@ -82,7 +82,9 @@ Named-Entity-Recognition/
 ## Getting started
 
 ```bash
-pip install tensorflow keras torch spacy nltk scikit-learn pandas matplotlib seaborn jupyter
+python3.11 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python -m spacy download en_core_web_sm
 jupyter notebook NLP_Project.ipynb
 ```
 
